@@ -2,7 +2,7 @@
 import aboutImage from "../assets/about-image.jpg";
 import { techStack } from "../data/techStack";
 import { motion } from "framer-motion";
-import { FaGithub } from "react-icons/fa";
+
 
 const About = () => {
   return (
