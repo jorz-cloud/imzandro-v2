@@ -8,7 +8,7 @@ export const projects: Project[] = [
     title: "E-Commerce Platform",
     description:
       "A modern shopping experience with product listings, responsive layouts, and an intuitive interface.",
-    image: "/images/project-4.jpg",
+    image: "/images/project-4.png",
     category: "Web Development",
     technologies: ["React", "TypeScript", "Tailwind CSS"],
     demo: "https://zkamote-crunch.vercel.app/",
