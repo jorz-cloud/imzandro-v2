@@ -11,7 +11,7 @@ export const projects: Project[] = [
     image: "/images/project-4.jpg",
     category: "Web Development",
     technologies: ["React", "TypeScript", "Tailwind CSS"],
-    demo: "https://example.com",
+    demo: "https://zkamote-crunch.vercel.app/",
     github: "https://github.com/",
   },
   {
