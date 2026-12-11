@@ -1,4 +1,4 @@
-import type { Project, Skill, Service , HomeDetails} from "../types";
+import type { Project, Skill , HomeDetails} from "../types";
 
 
 

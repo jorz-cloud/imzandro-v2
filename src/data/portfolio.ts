@@ -7,7 +7,7 @@ export interface Project {
   category: string;
   description: string;
   image: string;
-  link: string;
+  link?: string;
 }
 
 export const projects: Project[] = [

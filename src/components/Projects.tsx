@@ -73,13 +73,13 @@ const Projects = () => {
 
           {/* Image */}
           <a
-            href={project.link}
+            href={project.demo}
             className="block overflow-hidden rounded-2xl bg-gray-100"
           >
             <img
               src={project.image}
               alt={project.title}
-              className="w-full aspect-[4/3] object-cover transition duration-500 group-hover:scale-105"
+              className="w-full aspect-4/3 object-cover transition duration-500 group-hover:scale-105"
             />
           </a>
 
@@ -100,7 +100,7 @@ const Projects = () => {
             </h3>
 
             <a
-              href={project.link}
+              href={project.demo}
               className="text-textdark hover:text-accent transition"
               aria-label={`View ${project.title}`}
             >
