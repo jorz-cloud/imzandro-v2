@@ -8,7 +8,7 @@ export const projects: Project[] = [
     title: "E-Commerce Platform",
     description:
       "A modern shopping experience with product listings, responsive layouts, and an intuitive interface.",
-    image: "/images/project-1.jpg",
+    image: "/images/project-4.jpg",
     category: "Web Development",
     technologies: ["React", "TypeScript", "Tailwind CSS"],
     demo: "https://example.com",
@@ -16,13 +16,13 @@ export const projects: Project[] = [
   },
   {
     id: 2,
-    title: "Task Management App",
+    title: "Glass Sheet Calculator",
     description:
-      "A productivity application for organizing tasks and managing everyday workflows.",
-    image: "/images/project-2.jpg",
+      "A smart glass sheet calculator that Simplifies glass measurements and cutting calculations.",
+    image: "/images/project-5.png",
     category: "Web Application",
     technologies: ["React", "TypeScript", "Vite"],
-    demo: "https://example.com",
+    demo: "https://jzglass-calculator.vercel.app/",
     github: "https://github.com/",
   },
   {
@@ -30,7 +30,7 @@ export const projects: Project[] = [
     title: "Creative Agency Website",
     description:
       "A clean agency website focused on visual storytelling, responsive design, and user experience.",
-    image: "/images/project-3.jpg",
+    image: "/images/project-6.jpg",
     category: "Web Design",
     technologies: ["React", "Tailwind CSS", "Framer Motion"],
     demo: "https://example.com",
