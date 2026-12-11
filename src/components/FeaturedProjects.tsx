@@ -30,7 +30,7 @@ const FeaturedProjects = () => {
       </h2>
     </motion.div>
 
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+    <div className="grid grid-cols-1 grid-rows-2 md:grid-cols-2 gap-6">
 
       {/* Main Project - Slide From Left */}
       <motion.div
