@@ -1,5 +1,5 @@
-import project1 from "../assets/project-1.png";
-import project2 from "../assets/project-2.png";
+import project1 from "../assets/project-1.jpg";
+import project2 from "../assets/project-2.jpg";
 import project3 from "../assets/project-3.png";
 
 export interface Project {

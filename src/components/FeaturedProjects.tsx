@@ -1,6 +1,6 @@
 
-import project1 from "../assets/project-1.png";
-import project2 from "../assets/project-2.png";
+import project1 from "../assets/project-1.jpg";
+import project2 from "../assets/project-2.jpg";
 import project3 from "../assets/project-3.png";
 import { motion } from "framer-motion";
 
@@ -50,14 +50,14 @@ const FeaturedProjects = () => {
           className="absolute inset-0 w-full h-full object-cover transition duration-500 group-hover:scale-105"
         />
 
-        <div className="absolute inset-0 bg-linear-to-t from-black/70 to-transparent" />
+        <div className="absolute inset-0" />
 
         <div className="absolute bottom-0 p-8 text-white">
           <p className="text-sm uppercase tracking-widest">
             Featured Project
           </p>
           <h3 className="text-3xl font-bold mt-2">
-            Project One
+           
           </h3>
         </div>
       </motion.div>
@@ -87,7 +87,7 @@ const FeaturedProjects = () => {
 
           <div className="absolute bottom-0 p-6 text-white">
             <h3 className="text-2xl font-bold">
-              Project Two
+             
             </h3>
           </div>
         </motion.div>
@@ -110,11 +110,11 @@ const FeaturedProjects = () => {
             className="absolute inset-0 w-full h-full object-cover transition duration-500 group-hover:scale-105"
           />
 
-          <div className="absolute inset-0 bg-linear-to-t from-black/70 to-transparent" />
+          <div className="absolute inset-0" />
 
           <div className="absolute bottom-0 p-6 text-white">
             <h3 className="text-2xl font-bold">
-              Project Three
+       
             </h3>
           </div>
         </motion.div>
